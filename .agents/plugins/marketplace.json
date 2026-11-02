@@ -1,0 +1,12 @@
+{
+  "name": "read-guard-codex",
+  "interface": { "displayName": "Read Guard for Codex" },
+  "plugins": [
+    {
+      "name": "read-guard",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_USE" },
+      "category": "Productivity"
+    }
+  ]
+}

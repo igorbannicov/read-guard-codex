@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "read-guard",
+  "version": "1.0.0",
+  "description": "Save context by blocking large whole-file reads in Codex shell and file tools.",
+  "author": { "name": "Igor Bannicov" },
+  "repository": "https://github.com/igorbannicov/read-guard-codex",
+  "license": "MIT",
+  "keywords": ["tokens", "hooks", "read", "codex"],
+  "extensions": {
+    "com.openai": {
+      "hooks": "./hooks/hooks.json"
+    }
+  }
+}
