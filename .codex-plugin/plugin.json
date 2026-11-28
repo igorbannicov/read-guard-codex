@@ -4,5 +4,6 @@
   "description": "Save context by blocking large whole-file reads in Codex shell and file tools.",
   "author": { "name": "Igor Bannicov" },
   "license": "MIT",
-  "hooks": "./hooks/hooks.json"
+  "hooks": "./hooks/hooks.json",
+  "skills": "./skills/"
 }

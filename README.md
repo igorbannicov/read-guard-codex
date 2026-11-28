@@ -86,6 +86,9 @@ Set environment variables in the environment that launches Codex:
 `CODEX_HOME` defaults to `~/.codex`. Claude's log stays separate.
 The log contains timestamps, session IDs, absolute file paths, and estimated token counts; file contents are not logged.
 
+In Codex, invoke `$read-guard:stats` to display the report in chat. The plugin packages this skill alongside the hook.
+After updating an installation, refresh or reinstall the plugin and start a new chat to load the skill.
+
 From the repository root, run:
 
 ```sh
